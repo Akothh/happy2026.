@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year 2026 🤍</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Roboto', sans-serif;
+    background: radial-gradient(circle at top, #ff4d4d, #b30000);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+  }
+
+  /* Main card */
+  .card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(8px);
+    padding: 3rem;
+    border-radius: 20px;
+    max-width: 750px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    position: relative;
+    animation: fadeIn 2s ease forwards;
+  }
+
+  /* Heading */
+  h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 8px #800000;
+    animation: bounce 2s infinite;
+  }
+
+  /* 2026 Logo */
+  .logo {
+    font-family: 'Pacifico', cursive;
+    font-size: 3rem;
+    color: gold;
+    margin: 0.5em 0;
+    text-shadow: 2px 2px 8px #660000;
+    animation: sparkle 2s infinite alternate;
+  }
+
+  p {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    margin: 1rem 0;
+  }
+
+  .signature {
+    margin-top: 2rem;
+    font-weight: bold;
+    font-size: 1rem;
+  }
+
+  /* Animations */
+  @keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+
+  @keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+    40% {transform: translateY(-15px);}
+    60% {transform: translateY(-7px);}
+  }
+
+  @keyframes sparkle {
+    0% {text-shadow: 2px 2px 8px #660000;}
+    50% {text-shadow: 4px 4px 20px gold;}
+    100% {text-shadow: 2px 2px 8px #660000;}
+  }
+
+  /* Fireworks */
+  .firework {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: gold;
+    border-radius: 50%;
+    animation: explode 1.5s ease-out forwards;
+  }
+
+  @keyframes explode {
+    0% {transform: scale(1) translate(0,0); opacity:1;}
+    100% {transform: scale(0.5) translate(var(--x), var(--y)); opacity:0;}
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h1>Happy New Year 🤍</h1>
+  <div class="logo">2026</div>
+
+  <p>
+    I don’t say this enough, but I’m really grateful for you….
+    For your patience with me, for how you show up, and for the way
+    you make life feel a little lighter.
+  </p>
+
+  <p>
+    Last year wasn’t perfect… but having you in it made it meaningful.
+    Thank you for the laughs, the reassurance, the random conversations,
+    and the love you give so effortlessly.
+  </p>
+
+  <p>
+    As we step into this new year, I’m excited for us, for growth,
+    the ventures, the memories, the laughter and all the little moments
+    in between.
+  </p>
+
+  <p>
+    Thank you for choosing me the way you do.
+    Here’s to another year and more love that feels safe and real.
+  </p>
+
+  <p>
+    Cheers to a beautiful year ahead 🥂❤️
+  </p>
+
+  <div class="signature">With love from FEI (Your BabyBoo)</div>
+</div>
+
+<script>
+  // Fireworks effect
+  function createFirework() {
+    const firework = document.createElement('div');
+    firework.classList.add('firework');
+
+    const x = (Math.random() - 0.5) * 400 + "px";
+    const y = (Math.random() - 0.5) * 400 + "px";
+    firework.style.setProperty('--x', x);
+    firework.style.setProperty('--y', y);
+
+    firework.style.left = Math.random() * window.innerWidth + "px";
+    firework.style.top = Math.random() * window.innerHeight + "px";
+
+    document.body.appendChild(firework);
+    setTimeout(() => firework.remove(), 1500);
+  }
+
+  setInterval(createFirework, 300);
+</script>
+
+</body>
+</html>
